@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+
+body {
+  background-color: #F5F5F5;
+  color: #0E0D0B;
+  padding: 0 20px;
+}
+
+#container {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+#text {
+  width: 100%;
+  max-width: 960px;
+}
+
+#header {
+  text-align: center;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 960px;
+}
+
+h1 {
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 30px;
+}
+
+#subhed {
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+#lead-image {
+  width: 100%;
+  max-width: 650px;
+}
+
+p {
+  font-family: Garamond, 'Times New Roman', Times, serif;
+  margin-bottom: 10px;
+}
+
+/* Styles specifically for smaller screens go inside of this code bracket. */
+@media screen and (max-width: 750px){
+
+h1 {
+    font-size: 24px;
+}
+}
